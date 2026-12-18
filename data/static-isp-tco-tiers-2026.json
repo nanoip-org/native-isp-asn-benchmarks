@@ -1,0 +1,57 @@
+{
+  "datasetId": "nanoip-static-isp-tco-tiers-2026",
+  "title": "Static ISP Proxy 5-Factor TCO & Market Tier Comparison Dataset (2026)",
+  "version": "2026.12",
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-12-05",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "NanoIP",
+    "url": "https://www.nanoip.net"
+  },
+  "normalizedBaseline": {
+    "billingPeriodDays": 30,
+    "tenancy": "100% single-tenant dedicated IP",
+    "ipOrigin": "Verifiable native local carrier ASN & RIR record",
+    "sustainedBandwidthMbps": 20,
+    "traffic": "Unlimited",
+    "protocols": "HTTP(S) and SOCKS5 on one IP",
+    "udpOverSocks5": "Included by default"
+  },
+  "studyUrl": "https://www.nanoip.net/blog/real-cost-of-cheap-isp-proxies",
+  "tiers": [
+    {
+      "tierId": "tier-1-budget-headline",
+      "tierName": "Tier 1: Budget headline static ISP",
+      "ipOrigin": "Often broadcast or unstated",
+      "defaultBandwidth": "Often capped at 5 Mbps or unspecified",
+      "protocolsPerIp": "Often single protocol or SOCKS5 only",
+      "udpSupport": "Usually unsupported",
+      "tenancyAndHygiene": "Frequently shared or unscreened recycled pool",
+      "checkoutFees": "Often +2% to +5% plus fixed per-order surcharge",
+      "normalizedCostMultiplier": "Often cannot reach 20 Mbps native UDP baseline"
+    },
+    {
+      "tierId": "tier-2-modular-addon",
+      "tierName": "Tier 2: Modular add-on static ISP",
+      "ipOrigin": "Base non-native; native sold as +50% to +100% higher tier",
+      "defaultBandwidth": "Typically 5 Mbps default; 20 Mbps upgrade adds +60% to +450%",
+      "protocolsPerIp": "Usually one protocol chosen at checkout",
+      "udpSupport": "Paid monthly add-on per IP",
+      "tenancyAndHygiene": "Mixed dedicated/shared tiers",
+      "checkoutFees": "Frequently adds gateway/card surcharges at checkout",
+      "normalizedCostMultiplier": "1.7x to 5.0x headline entry price once normalized"
+    },
+    {
+      "tierId": "tier-3-carrier-grade-native",
+      "tierName": "Tier 3: Carrier-grade dedicated native ISP (NanoIP standard)",
+      "ipOrigin": "Verifiable local carrier ASN & RIR record (AS3462, AS701, AS9848, AS2497)",
+      "defaultBandwidth": "20 Mbps included by default, unlimited traffic",
+      "protocolsPerIp": "HTTP(S) and SOCKS5 on the same IP",
+      "udpSupport": "Enabled over SOCKS5 by default, no extra fee",
+      "tenancyAndHygiene": "100% single-tenant dedicated IP for 30/90/180/360 days",
+      "checkoutFees": "$0 payment fees",
+      "normalizedCostMultiplier": "1.0x transparent upfront price (standard from $10.20/IP/30d)"
+    }
+  ]
+}
