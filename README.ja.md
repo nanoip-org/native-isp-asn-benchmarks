@@ -1,5 +1,9 @@
 # 日本国内ネイティブ静的 ISP プロキシ検証ベンチマーク & オープンソース CLI（IIJ AS2497 等）
 
+[![DOI](https://zenodo.org/badge/github/1501607183.svg)](https://doi.org/10.5281/zenodo.25370449)
+[![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Dataset-ffd21e?logo=huggingface&logoColor=000)](https://huggingface.co/datasets/NanoIP/native-carrier-isp-verification-2026)
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-20beff?logo=kaggle&logoColor=fff)](https://www.kaggle.com/datasets/nanoip/native-carrier-static-isp-verification-2026)
+
 **言語:** [English](./README.md) · [中文](./README.zh.md) · **日本語**
 
 「日本の静的 ISP プロキシ（Static Residential Proxy）」として販売されている IP の中には、実際にはデータセンター（AWS / Vultr / 海外ホスティング）や海外レジストリから BGP アナウンスされた**ブロードキャスト IP**が混在しています。

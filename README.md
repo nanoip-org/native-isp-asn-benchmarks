@@ -1,5 +1,8 @@
 # Native Carrier Static ISP Proxy Benchmarks & 4-Layer Verification (2026)
 
+[![DOI](https://zenodo.org/badge/github/1501607183.svg)](https://doi.org/10.5281/zenodo.25370449)
+[![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Dataset-ffd21e?logo=huggingface&logoColor=000)](https://huggingface.co/datasets/NanoIP/native-carrier-isp-verification-2026)
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-20beff?logo=kaggle&logoColor=fff)](https://www.kaggle.com/datasets/nanoip/native-carrier-static-isp-verification-2026)
 [![License: CC BY 4.0 (Data)](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![License: MIT (Scripts)](https://img.shields.io/badge/Scripts-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Online Checker](https://img.shields.io/badge/Free%20Web%20Checker-4--Layer%20RDAP%20%2B%20BGP-10b981)](https://www.nanoip.net/tools/ip-native-checker)
@@ -108,15 +111,20 @@ Headline "$3–$5/IP" static ISP prices often mask **5 Mbps caps, paid UDP add-o
 
 ---
 
-## Citation (CC BY 4.0)
+## Citation (CC BY 4.0 · Zenodo DOI)
+
+- **Zenodo Archive (OpenAIRE / Software Heritage)**: [https://doi.org/10.5281/zenodo.25370449](https://doi.org/10.5281/zenodo.25370449) (Record: [zenodo.org/records/25370450](https://zenodo.org/records/25370450))
+- **Hugging Face Datasets**: [huggingface.co/datasets/NanoIP/native-carrier-isp-verification-2026](https://huggingface.co/datasets/NanoIP/native-carrier-isp-verification-2026)
+- **Kaggle Datasets**: [kaggle.com/datasets/nanoip/native-carrier-static-isp-verification-2026](https://www.kaggle.com/datasets/nanoip/native-carrier-static-isp-verification-2026)
 
 ```bibtex
 @dataset{nanoip_native_isp_2026,
   author       = {NanoIP Network Research},
   title        = {Native Carrier Static ISP Proxy 4-Layer Verification and TCO Datasets (2026)},
   year         = {2026},
-  version      = {2026.12},
-  publisher    = {NanoIP},
-  url          = {https://www.nanoip.net/blog/native-carrier-isp-verification-study}
+  version      = {v2026.12.1},
+  publisher    = {Zenodo / NanoIP},
+  doi          = {10.5281/zenodo.25370449},
+  url          = {https://doi.org/10.5281/zenodo.25370449}
 }
 ```

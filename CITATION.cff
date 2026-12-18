@@ -26,5 +26,6 @@ keywords:
   - AS10704
   - SOCKS5 UDP
 license: CC-BY-4.0
-version: "2026.12"
+doi: "10.5281/zenodo.25370449"
+version: "2026.12.1"
 date-released: "2026-12-18"
