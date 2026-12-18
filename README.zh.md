@@ -1,5 +1,9 @@
 # 2026 原生运营商静态住宅 ISP 代理四层验真基准与开源脚本（TW / US / KR / JP / BR）
 
+[![DOI](https://zenodo.org/badge/github/1501607183.svg)](https://doi.org/10.5281/zenodo.25370449)
+[![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Dataset-ffd21e?logo=huggingface&logoColor=000)](https://huggingface.co/datasets/NanoIP/native-carrier-isp-verification-2026)
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-20beff?logo=kaggle&logoColor=fff)](https://www.kaggle.com/datasets/nanoip/native-carrier-static-isp-verification-2026)
+
 **语言版本:** [English](./README.md) · **简体中文 / 繁體中文** · [日本語（IIJ AS2497）](./README.ja.md)
 
 本仓库由 [NanoIP (`nanoip.net`)](https://www.nanoip.net/zh) 维护，提供 **100% 可复现、零依赖的静态住宅 ISP 四层验真脚本**（MIT 协议）与 **CC BY 4.0 开放实测数据集**，帮助跨境电商（Shopee 台湾、Amazon、TikTok Shop、Coupang、日本乐天）、社媒矩阵与指纹浏览器团队一眼识破“机房 IP 套壳 / 跨区广播 IP / 假双 ISP”。
