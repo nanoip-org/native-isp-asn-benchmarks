@@ -124,21 +124,126 @@ ipinfo = load_json(os.environ.get("IPINFO_JSON", "{}"))
 bgp = load_json(os.environ.get("BGP_JSON", "{}"))
 rdap = load_json(os.environ.get("RDAP_JSON", "{}"))
 
-# Layer 1: RIR RDAP
-rir_country = (rdap.get("country") or "").upper() or "N/A"
+# Layer 1: RIR RDAP (with ARIN/RIR vCard adr fallback when top-level `country` is omitted)
+VCARD_COUNTRY_TO_ISO2 = {
+    "united states": "US",
+    "united states of america": "US",
+    "usa": "US",
+    "canada": "CA",
+    "puerto rico": "PR",
+    "mexico": "MX",
+    "united kingdom": "GB",
+    "great britain": "GB",
+    "germany": "DE",
+    "france": "FR",
+    "netherlands": "NL",
+    "the netherlands": "NL",
+    "italy": "IT",
+    "spain": "ES",
+    "poland": "PL",
+    "sweden": "SE",
+    "switzerland": "CH",
+    "ireland": "IE",
+    "belgium": "BE",
+    "austria": "AT",
+    "norway": "NO",
+    "denmark": "DK",
+    "finland": "FI",
+    "portugal": "PT",
+    "romania": "RO",
+    "czechia": "CZ",
+    "czech republic": "CZ",
+    "ukraine": "UA",
+    "russia": "RU",
+    "russian federation": "RU",
+    "turkey": "TR",
+    "united arab emirates": "AE",
+    "israel": "IL",
+    "saudi arabia": "SA",
+    "south africa": "ZA",
+    "brazil": "BR",
+    "brasil": "BR",
+    "argentina": "AR",
+    "chile": "CL",
+    "colombia": "CO",
+    "peru": "PE",
+    "taiwan": "TW",
+    "taiwan, province of china": "TW",
+    "japan": "JP",
+    "south korea": "KR",
+    "korea, republic of": "KR",
+    "republic of korea": "KR",
+    "singapore": "SG",
+    "hong kong": "HK",
+    "china": "CN",
+    "india": "IN",
+    "australia": "AU",
+    "new zealand": "NZ",
+    "vietnam": "VN",
+    "viet nam": "VN",
+    "thailand": "TH",
+    "malaysia": "MY",
+    "indonesia": "ID",
+    "philippines": "PH",
+}
+
+def normalize_country_token(raw: str):
+    cleaned = str(raw or "").strip().rstrip(".,")
+    if not cleaned:
+        return None
+    if re.fullmatch(r"[A-Za-z]{2}", cleaned):
+        return cleaned.upper()
+    return VCARD_COUNTRY_TO_ISO2.get(cleaned.lower())
+
+def ordered_entities(entities):
+    if not isinstance(entities, list):
+        return []
+    reg = [e for e in entities if isinstance(e, dict) and "registrant" in (e.get("roles") or [])]
+    rest = [e for e in entities if isinstance(e, dict) and "registrant" not in (e.get("roles") or [])]
+    return reg + rest
+
+def extract_vcard_fn(entities):
+    for ent in ordered_entities(entities):
+        vcard = ent.get("vcardArray")
+        if isinstance(vcard, list) and len(vcard) > 1 and isinstance(vcard[1], list):
+            for field in vcard[1]:
+                if isinstance(field, list) and len(field) >= 4 and field[0] == "fn" and str(field[3]).strip():
+                    return str(field[3]).strip()
+        nested = extract_vcard_fn(ent.get("entities"))
+        if nested:
+            return nested
+    return None
+
+def extract_vcard_country(entities):
+    for ent in ordered_entities(entities):
+        vcard = ent.get("vcardArray")
+        if isinstance(vcard, list) and len(vcard) > 1 and isinstance(vcard[1], list):
+            for field in vcard[1]:
+                if not isinstance(field, list) or len(field) < 4 or field[0] != "adr":
+                    continue
+                params = field[1] if isinstance(field[1], dict) else {}
+                if isinstance(params.get("cc"), str):
+                    cc = normalize_country_token(params["cc"])
+                    if cc:
+                        return cc
+                if isinstance(field[3], list) and len(field[3]) >= 7 and isinstance(field[3][6], str):
+                    cc = normalize_country_token(field[3][6])
+                    if cc:
+                        return cc
+                if isinstance(params.get("label"), str):
+                    lines = [line.strip() for line in params["label"].splitlines() if line.strip()]
+                    for line in reversed(lines):
+                        cc = normalize_country_token(line)
+                        if cc:
+                            return cc
+        nested = extract_vcard_country(ent.get("entities"))
+        if nested:
+            return nested
+    return None
+
+rir_country = (rdap.get("country") or "").upper() or extract_vcard_country(rdap.get("entities")) or "N/A"
 rir_name = rdap.get("name") or rdap.get("handle") or "N/A"
-rir_org = "N/A"
-for ent in rdap.get("entities") or []:
-    vcard = ent.get("vcardArray")
-    if isinstance(vcard, list) and len(vcard) > 1 and isinstance(vcard[1], list):
-        for field in vcard[1]:
-            if isinstance(field, list) and len(field) >= 4 and field[0] == "fn" and field[3]:
-                rir_org = str(field[3])
-                break
-    if rir_org != "N/A":
-        break
-if rir_org == "N/A":
-    rir_org = rir_name
+rir_org = extract_vcard_fn(rdap.get("entities")) or rir_name
 
 # Layer 2: RIPEstat BGP
 bgp_data = bgp.get("data") or {}
