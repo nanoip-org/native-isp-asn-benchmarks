@@ -73,3 +73,11 @@ npx github:nanoip-org/native-isp-proxy-verifier --proxy socks5://USER:PASS@HOST:
 | **IP 卫生风险** | 100% 单租户独享，下单前明确展示运营商 ASN | 部分动态拨号 VPS 重启换 IP 会触发电商二次验证，选错易买到广播段 |
 
 详细测算与 5 维度隐性成本拆解见：[`data/static-isp-tco-tiers-2026.json`](./data/static-isp-tco-tiers-2026.json) 与 [中华电信静态 ISP 代理 vs 家宽 VPS 对比报告](https://www.nanoip.net/zh/blog/chunghwa-isp-proxy-vs-vps)。
+
+---
+
+## 社区实测与讨论汇总
+
+- **中文（NodeSeek）**：[买完静态住宅 / ISP 代理如何 10 秒四层验货与实测讨论](https://www.nodeseek.com/post-1140262-1)
+- **English（Dev.to）**：[How to Verify Native Static ISP Proxies Programmatically (4-Layer RDAP / BGP / UDP Audit)](https://dev.to/nanoipnet/how-to-verify-native-static-isp-proxies-programmatically-4-layer-rdap-bgp-origin-asn-rdns--29l)
+- **日本語（Zenn）**：[日本の静的ISPプロキシが国内ネイティブ（IIJ AS2497等）か検証する4層手法](https://zenn.dev/jonas/articles/9d3f8c0453cf4f)
