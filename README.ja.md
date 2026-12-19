@@ -57,3 +57,11 @@ npx github:nanoip-org/native-isp-proxy-verifier --proxy socks5://USER:PASS@HOST:
 3. **UDP と WebRTC の整合性**：アンチディテクトブラウザやモバイル系アプリ運用では SOCKS5 UDP の有無が重要です。上記 CLI で購入直後に `UDP ASSOCIATE` の疎通を確認できます。
 
 全実測データ（CC BY 4.0）は [`data/native-carrier-isp-verification-2026.json`](./data/native-carrier-isp-verification-2026.json) に収録しています。
+
+---
+
+## コミュニティ検証記事・ディスカッション
+
+- **日本語（Zenn）**：[日本の静的ISPプロキシが国内ネイティブ（IIJ AS2497等）か検証する4層手法（RDAP・BGP・UDP・OSS公開）](https://zenn.dev/jonas/articles/9d3f8c0453cf4f)
+- **English（Dev.to）**：[How to Verify Native Static ISP Proxies Programmatically: 4-Layer RDAP, BGP Origin ASN, rDNS & SOCKS5 UDP Audit](https://dev.to/nanoipnet/how-to-verify-native-static-isp-proxies-programmatically-4-layer-rdap-bgp-origin-asn-rdns--29l)
+- **中文（NodeSeek）**：[静的住宅 / ネイティブ ISP プロキシ 4 層検証スクリプト実測スレッド](https://www.nodeseek.com/post-1140262-1)

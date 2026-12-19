@@ -111,6 +111,14 @@ Headline "$3–$5/IP" static ISP prices often mask **5 Mbps caps, paid UDP add-o
 
 ---
 
+## Community Verification Walkthroughs
+
+- **English (Dev.to)**: [How to Verify Native Static ISP Proxies Programmatically: 4-Layer RDAP, BGP Origin ASN, rDNS & SOCKS5 UDP Audit](https://dev.to/nanoipnet/how-to-verify-native-static-isp-proxies-programmatically-4-layer-rdap-bgp-origin-asn-rdns--29l)
+- **日本語 (Zenn)**: [日本の静的ISPプロキシが国内ネイティブ（IIJ AS2497等）か検証する4層手法（RDAP・BGP・UDP・OSS公開）](https://zenn.dev/jonas/articles/9d3f8c0453cf4f)
+- **中文 (NodeSeek)**: [静态住宅 / 原生 ISP 代理 10 秒四层验货脚本与实测讨论](https://www.nodeseek.com/post-1140262-1)
+
+---
+
 ## Citation (CC BY 4.0 · Zenodo DOI)
 
 - **Zenodo Archive (OpenAIRE / Software Heritage)**: [https://doi.org/10.5281/zenodo.25370449](https://doi.org/10.5281/zenodo.25370449) (Record: [zenodo.org/records/25370450](https://zenodo.org/records/25370450))
