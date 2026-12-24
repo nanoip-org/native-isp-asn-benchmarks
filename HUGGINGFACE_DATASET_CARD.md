@@ -26,13 +26,14 @@ size_categories:
 
 ## Dataset Summary
 
-Published by **[NanoIP (`nanoip.net`)](https://www.nanoip.net)** under **CC BY 4.0**, this open internet-measurement dataset documents verifiable native local-carrier static ISP proxy allocations across five key regional telecom networks:
+Published by **[NanoIP (`nanoip.net`)](https://www.nanoip.net)** under **CC BY 4.0**, this open internet-measurement dataset documents verifiable native local-carrier static ISP proxy allocations across six flagship regional telecom networks:
 
-1. **Taiwan — Chunghwa Telecom / HiNet (`AS3462`, TWNIC/APNIC)**
-2. **United States — Verizon Business (`AS701`, ARIN `UUNET63`)**
-3. **South Korea — Sejong Networks (`AS9848`, KRNIC)**
-4. **Japan (Tokyo) — Internet Initiative Japan / IIJ (`AS2497`, APNIC/JPNIC Dual-ISP)**
-5. **Brazil (Rio de Janeiro) — ML Telecom (`AS10704`, Registro.br/LACNIC)**
+1. **Taiwan — Chunghwa Telecom / HiNet (`AS3462`, TWNIC/APNIC `HINET-NET`)**
+2. **United States — AT&T (`AS7018`, ARIN `SBCIS-SBIS`, Dual-ISP, FCrDNS `…lightspeed.irvnca.sbcglobal.net`)**
+3. **United States — Verizon Business (`AS701`, ARIN `UUNET63`)**
+4. **South Korea — Sejong Networks (`AS9848`, KRNIC)**
+5. **Japan (Tokyo) — Internet Initiative Japan / IIJ (`AS2497`, APNIC/JPNIC Dual-ISP)**
+6. **Brazil (Rio de Janeiro) — ML Telecom (`AS10704`, Registro.br/LACNIC)**
 
 Alongside the 4-layer network verification table (`native-carrier-isp-verification-2026.csv` / `.json`), this dataset includes a normalized 5-factor Total Cost of Ownership (TCO) market tier benchmark (`static-isp-tco-tiers-2026.csv` / `.json`) comparing budget headline static ISP offers against modular add-on tiers and carrier-grade 20 Mbps + default SOCKS5 UDP baselines.
 

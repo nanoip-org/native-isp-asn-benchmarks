@@ -1,9 +1,9 @@
 {
   "datasetId": "nanoip-static-isp-tco-tiers-2026",
   "title": "Static ISP Proxy 5-Factor TCO & Market Tier Comparison Dataset (2026)",
-  "version": "2026.12",
+  "version": "2026.12.2",
   "publishedAt": "2026-11-30",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-24",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": {
     "name": "NanoIP",
@@ -45,7 +45,7 @@
     {
       "tierId": "tier-3-carrier-grade-native",
       "tierName": "Tier 3: Carrier-grade dedicated native ISP (NanoIP standard)",
-      "ipOrigin": "Verifiable local carrier ASN & RIR record (AS3462, AS701, AS9848, AS2497)",
+      "ipOrigin": "Verifiable local carrier ASN & RIR record (AS3462, AS7018, AS701, AS9848, AS2497, AS10704)",
       "defaultBandwidth": "20 Mbps included by default, unlimited traffic",
       "protocolsPerIp": "HTTP(S) and SOCKS5 on the same IP",
       "udpSupport": "Enabled over SOCKS5 by default, no extra fee",
