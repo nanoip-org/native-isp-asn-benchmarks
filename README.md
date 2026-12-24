@@ -114,7 +114,8 @@ Headline "$3–$5/IP" static ISP prices often mask **5 Mbps caps, paid UDP add-o
 
 ## Community Verification Walkthroughs
 
-- **English (Dev.to)**: [How to Verify Native Static ISP Proxies Programmatically: 4-Layer RDAP, BGP Origin ASN, rDNS & SOCKS5 UDP Audit](https://dev.to/nanoipnet/how-to-verify-native-static-isp-proxies-programmatically-4-layer-rdap-bgp-origin-asn-rdns--29l)
+- **English (Dev.to — US AT&T `AS7018`)**: [Auditing US AT&T (AS7018) Static ISP Proxies Across 4 Network Layers — Plus a Real MaxMind vs. Multi-Feed GeoIP Gotcha](https://dev.to/nanoipnet/auditing-us-att-as7018-static-isp-proxies-across-4-network-layers-plus-a-real-maxmind-vs-10fb)
+- **English (Dev.to — 4-Layer CLI)**: [How to Verify Native Static ISP Proxies Programmatically: 4-Layer RDAP, BGP Origin ASN, rDNS & SOCKS5 UDP Audit](https://dev.to/nanoipnet/how-to-verify-native-static-isp-proxies-programmatically-4-layer-rdap-bgp-origin-asn-rdns--29l)
 - **日本語 (Zenn)**: [日本の静的ISPプロキシが国内ネイティブ（IIJ AS2497等）か検証する4層手法（RDAP・BGP・UDP・OSS公開）](https://zenn.dev/jonas/articles/9d3f8c0453cf4f)
 - **日本語 (Note)**: [Amazon日本・楽天の複数アカウント運用で「偽の日本住宅IP」に引っかからないための10秒チェック手順](https://note.com/jonasvon/n/n826380e904db)
 - **한국어 (Velog)**: [한국 고정 ISP 프록시(세종네트웍스 AS9848) 10초 4계층 검증 가이드](https://velog.io/@nanoip-net/korea-native-static-isp-proxy-4-layer-verification-as9848)
